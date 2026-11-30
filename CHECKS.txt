@@ -1,0 +1,6 @@
+28 days: 406 intervals, 3276 triples, 16 distinct paths, rank 15/16; bit dates [7, 11, 20, 24]; endpoints 1/2 and 1; 5 rational theta checks PASS
+Stationary phase: [1024, 1344]/1792 = 4/7, 3/4; PASS
+Longest run counts: [{3: 4, 6: 4}, {6: 8}]
+21 days: 231 intervals, 1330 triples, 16 distinct paths, rank 15/16; bit dates [1, 8, 12, 19]; endpoints 1/2 and 1; 5 rational theta checks PASS
+K=3: 820 intervals, 9880 triples, sharp endpoints 1/2, 1; PASS
+Minimax probability regret = 1/16 at q=3/4; PASS
