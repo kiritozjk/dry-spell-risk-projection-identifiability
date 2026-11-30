@@ -10,3 +10,6 @@ authors:
     orcid: "https://orcid.org/0009-0002-5055-2527"
 repository-code: "https://github.com/kiritozjk/dry-spell-risk-projection-identifiability"
 abstract: "Exact synthetic rainfall identification constructions and reproducible checks. Astra and ChatGPT are credited AI research collaborators. Not peer reviewed."
+date-released: '2026-11-30'
+doi: '10.5281/zenodo.24691344'
+url: 'https://doi.org/10.5281/zenodo.24691344'
