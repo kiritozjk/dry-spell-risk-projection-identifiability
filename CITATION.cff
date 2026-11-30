@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite the versioned research note and reproducibility archive when released."
+title: "Sharp identification bounds for dry-spell risk under matching accumulated rainfall distributions and three-day marginals"
+type: software
+version: "0.1"
+authors:
+  - given-names: Jingkun
+    family-names: Zhang
+    affiliation: Independent Researcher
+    orcid: "https://orcid.org/0009-0002-5055-2527"
+repository-code: "https://github.com/kiritozjk/dry-spell-risk-projection-identifiability"
+abstract: "Exact synthetic rainfall identification constructions and reproducible checks. Astra and ChatGPT are credited AI research collaborators. Not peer reviewed."
