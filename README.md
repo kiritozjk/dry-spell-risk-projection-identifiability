@@ -7,6 +7,8 @@ For fixed 28-day rainfall trajectories, two equally weighted eight-member ensemb
 The construction matches separate projection laws, not the joint vector of all interval sums. The classical parity argument and union bounds are credited; exhaustive prior-art verification and independent review remain open.
 
 ## Release status
-The research-note v0.1 and reproducibility archive have been internally checked and authorized. Canonical PDF/ZIP transfer is pending; the publication is not yet a complete release and no DOI has been issued. See [proof companion](proof.md), [artifact checksums](ARTIFACTS.md), [prior-art boundary](PRIOR_ART.md) and [scoped licenses](LICENSE.md).
+The research-note v0.1 and reproducibility archive have been internally checked and authorized. Canonical PDF/ZIP and code are now public, byte-verified against the frozen manifest. Tagged release and DOI pending. Download the [research note PDF](B05_research_note_v0.1.pdf) and [reproducibility ZIP](B05_result_v0.1.zip). Run `python verify_b05.py` (standard library only); compare [check log](CHECKS.txt). See [proof companion](proof.md), [artifact checksums](ARTIFACTS.md), [prior-art boundary](PRIOR_ART.md) and [scoped licenses](LICENSE.md).
 
 Original scholarly text, figures and documentation are licensed under CC BY 4.0 and original code under MIT, only to the extent of rights held. Third-party material is excluded. The authorized public release supersedes historical private-candidate wording in the frozen artifacts. No exclusive rights over mathematical facts or ideas are claimed.
+
+First proof-bearing disclosure: [2026-11-30 16:43:59 UTC](https://github.com/kiritozjk/dry-spell-risk-projection-identifiability/commit/20c17949755c3cfe03b378190df8e7a07e640297). Exact binary upload: [commit 6fdec83ee6ae53132964cd6c48728fc32f333274](https://github.com/kiritozjk/dry-spell-risk-projection-identifiability/commit/6fdec83ee6ae53132964cd6c48728fc32f333274).

@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Please cite the versioned research note and reproducibility archive when released."
+message: "Please cite the versioned research note and reproducibility archive (v0.1)."
 title: "Sharp identification bounds for dry-spell risk under matching accumulated rainfall distributions and three-day marginals"
 type: software
 version: "0.1"
